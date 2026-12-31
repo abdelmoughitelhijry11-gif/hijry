@@ -1,0 +1,6 @@
+{
+  "name": "بيان — محلل الملفات وإدخال البيانات",
+  "description": "تطبيق ذكي لتحليل الملفات (Excel وCSV وPDF والصور والنصوص) واستخراج استمارات إدخال بيانات وجداول قابلة للتعديل والتصدير تلقائياً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
